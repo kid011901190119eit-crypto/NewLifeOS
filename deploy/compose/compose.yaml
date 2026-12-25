@@ -20,7 +20,7 @@ services:
       start_period: 10s
 
   valkey:
-    image: valkey/valkey:9.1.3@sha256:3add1a336a920ea54770a001ab6feb3da5fceea96a40373a3a2cd469b815f0b7
+    image: valkey/valkey:9.2.1@sha256:1b0f8bddc9e92cfb06880738844dcfab84133c7b6a4825f5379cfcd7b8d53c70
     environment:
       VALKEY_PASSWORD: ${VALKEY_PASSWORD:?deploy/compose/.env.example を .env に複製して値を入れる}
     # パスワードを compose.yaml に展開させないため、コンテナの中のシェルで環境変数から読む
